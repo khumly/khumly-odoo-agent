@@ -24,8 +24,7 @@ cd khumly-odoo-agent/odoo-sales-insights
 npm install
 ```
 
-`npm install` fetches the Khumly SDK from Khumly's own package host, which works today:
-`npm install https://agent.khumly.com/sdk/khumly-agent-latest.tgz`. Coming to npm: `npm install @khumly/agent`.
+`npm install` fetches the Khumly SDK from npm (`@khumly/agent`).
 
 ### ERPNext (Python)
 
@@ -35,7 +34,7 @@ pip install -r requirements.txt
 ```
 
 `requirements.txt` fetches the Khumly SDK from Khumly's own package index, which works today:
-`pip install khumly --extra-index-url https://agent.khumly.com/pypi/simple/`. Coming to PyPI: `pip install khumly`.
+`pip install khumly`.
 The SDK has no dependencies of its own.
 
 ## Quick start
