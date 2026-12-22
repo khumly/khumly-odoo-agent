@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Khumly Odoo agent: AI sales reports from Odoo and ERPNext"
+abstract: "Examples that turn a day of Odoo sales orders or ERPNext sales invoices into a short owner's report written by your own Khumly AI agent, through the Khumly Agent API. The data is summed up on your server; only totals reach the agent."
+authors:
+  - name: "Khumly"
+    website: "https://khumly.com"
+    email: "hello@khumly.com"
+license: MIT
+repository-code: "https://github.com/khumly/khumly-odoo-agent"
+url: "https://agent.khumly.com/docs/examples/odoo-sales-insights"
+keywords:
+  - "khumly"
+  - "odoo"
+  - "erpnext"
+  - "erp"
+  - "sales report"
+  - "ai agent"
+  - "agent api"

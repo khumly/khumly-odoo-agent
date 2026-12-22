@@ -1,0 +1,25 @@
+# Khumly Odoo agent
+
+> Two examples that turn a day of ERP data into a short owner's report written by the owner's own Khumly AI agent,
+> through the Khumly Agent API: Odoo sales orders (TypeScript, Node 22.6+) and ERPNext sales invoices (Python 3.9+).
+> The data is summed up on the user's server; only totals reach the agent. MIT.
+
+- Odoo: Odoo 14–18, Odoo.sh, Odoo Online, over JSON-RPC with an Odoo API key; `npm install`, `npm run dry-run`, `npm start`
+- ERPNext / Frappe: REST API with an API key and secret; `pip install -r requirements.txt`, `python summary.py --dry-run`; can post the summary back as a Comment
+- Khumly key: scope `chat`, in `KHUMLY_API_KEY`
+- Scheduling: run from cron at the end of the day
+- Cost: each report uses the Khumly account's credits
+- Licence: MIT for these examples; the Khumly service, API, models and brand are not open source
+
+## Docs
+
+- [README](https://github.com/khumly/khumly-odoo-agent/blob/main/README.md)
+- [Odoo example on the docs site](https://agent.khumly.com/docs/examples/odoo-sales-insights)
+- [ERPNext example on the docs site](https://agent.khumly.com/docs/examples/erpnext-python)
+- [Guide: ERP reports with approvals](https://agent.khumly.com/docs/guides/odoo-erpnext-reports-approval)
+
+## Related
+
+- [TypeScript SDK](https://github.com/khumly/khumly-js) and [Python SDK](https://github.com/khumly/khumly-python)
+- [More examples](https://github.com/khumly/khumly-examples)
+- [Khumly for developers](https://khumly.com/developers)
